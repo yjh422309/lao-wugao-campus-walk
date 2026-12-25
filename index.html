@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#182b23"><meta name="description" content="重新走一遍淅川五高的旧校园"><title>重回五高 · 3D校园漫游</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="game" aria-label="老五高校园3D漫游"></main>
+<header><div class="brand"><span class="seal">五</span><div><h1>重回五高</h1><span class="sub">淅川五高旧校区</span></div></div><nav><button id="mapToggle" aria-pressed="false">地图</button><button id="help" aria-label="操作说明">玩法</button></nav></header>
+<div id="overviewBadge" hidden>校园总览 · 拖动旋转，双指缩放</div>
+<aside id="miniWrap"><canvas id="mini" width="220" height="220" aria-label="小地图"></canvas><span id="where">西门</span></aside>
+<div id="zone"><span>当前位置</span><strong id="area">西门</strong><small id="hint">从校门走进来</small></div>
+<div id="pad" aria-label="移动摇杆"><i></i></div>
+<div id="actions"><button id="run" aria-label="按住跑步">跑</button><button id="reset" aria-label="回到西门">回校门</button></div>
+<div id="tip" role="status"></div>
+<dialog id="guide"><form method="dialog"><div class="eyebrow">互动漫游</div><h2>再走一次老五高</h2><p>左手推摇杆走路，右手在画面上滑动看四周。按住「跑」可加快速度。</p><p>点「地图」看校园全貌，也可以选择地点直接过去。电脑可用 WASD 或方向键移动。</p><button autofocus>回到校园</button></form></dialog>
+<dialog id="places"><form method="dialog" class="map-head"><div><div class="eyebrow">校园总览</div><h2>想去哪里？</h2></div><button>返回漫游</button></form><div id="points"></div></dialog>
+<div id="loading" role="status"><div class="loadbox"><span class="seal">五</span><h2>重回五高</h2><p id="progress">正在打开旧校园…</p><button id="retry" hidden>重新加载</button></div></div>
+<script type="module" src="game.js"></script></body></html>
